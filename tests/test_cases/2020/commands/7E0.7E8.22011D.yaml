@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.22011D
+test_cases:
+- expected_values:
+    GLADIATOR_ECT: 75
+  response: 7E80462011D8B
+- expected_values:
+    GLADIATOR_ECT: 87
+  response: 7E80462011D97
+- expected_values:
+    GLADIATOR_ECT: 91
+  response: 7E80462011D9B
+- expected_values:
+    GLADIATOR_ECT: 92
+  response: 7E80462011D9C
+- expected_values:
+    GLADIATOR_ECT: 96
+  response: 7E80462011DA0
+- expected_values:
+    GLADIATOR_ECT: 98
+  response: 7E80462011DA2
+- expected_values:
+    GLADIATOR_ECT: 101
+  response: 7E80462011DA5
