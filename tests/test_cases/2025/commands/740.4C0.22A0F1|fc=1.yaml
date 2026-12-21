@@ -41,7 +41,7 @@ test_cases:
     GLADIATOR_TT_FL: 0
   response: |-
     4C0100962A0F1009032
-    4C02100915CF1009032
+    4C02100035CF1009032
 - expected_values:
     GLADIATOR_TP_FL: 37
     GLADIATOR_TT_FL: 19

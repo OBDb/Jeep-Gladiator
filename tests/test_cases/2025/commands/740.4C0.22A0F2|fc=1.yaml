@@ -35,7 +35,7 @@ test_cases:
     GLADIATOR_TT_FR: 0
   response: |-
     4C0100962A0F2008E32
-    4C021150B5DF2008E32
+    4C02100035DF2008E32
 - expected_values:
     GLADIATOR_TP_FR: 35.5
     GLADIATOR_TT_FR: 14
