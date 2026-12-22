@@ -20,22 +20,16 @@ test_cases:
     4C02100915DF2008A3C
 - expected_values:
     GLADIATOR_TP_FR: 35
+    GLADIATOR_TT_FR: -3
+  response: |-
+    4C0100962A0F2008C2F
+    4C02100035DF2008C2F
+- expected_values:
+    GLADIATOR_TP_FR: 35
     GLADIATOR_TT_FR: 11
   response: |-
     4C0100962A0F2008C3D
     4C0210F035DF2008C3D
-- expected_values:
-    GLADIATOR_TP_FR: 35
-    GLADIATOR_TT_FR: 13
-  response: |-
-    4C0100962A0F2008C3F
-    4C02100035DF2008C3F
-- expected_values:
-    GLADIATOR_TP_FR: 35.5
-    GLADIATOR_TT_FR: 0
-  response: |-
-    4C0100962A0F2008E32
-    4C02100035DF2008E32
 - expected_values:
     GLADIATOR_TP_FR: 35.5
     GLADIATOR_TT_FR: 14
@@ -44,10 +38,10 @@ test_cases:
     4C02100515DF2008E40
 - expected_values:
     GLADIATOR_TP_FR: 36
-    GLADIATOR_TT_FR: 0
+    GLADIATOR_TT_FR: -2
   response: |-
-    4C0100962A0F2009032
-    4C021430B5DF2009032
+    4C0100962A0F2009030
+    4C02108035DF2009030
 - expected_values:
     GLADIATOR_TP_FR: 37
     GLADIATOR_TT_FR: 18
