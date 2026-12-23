@@ -7,5 +7,5 @@ test_cases:
     GLADIATOR_ODO: 19046.4
   response: 7E80562043B0915
 - expected_values:
-    GLADIATOR_ODO: 20938.752
-  response: 7E80562043B09FC
+    GLADIATOR_ODO: 20946.944
+  response: 7E80562043B09FD
