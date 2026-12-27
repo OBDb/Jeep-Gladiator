@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22040F
+test_cases:
+- expected_values:
+    GLADIATOR_FLI_7E0: 149.5944
+  response: 7E80562040F0107
+- expected_values:
+    GLADIATOR_FLI_7E0: 150.732
+  response: 7E80562040F0109
+- expected_values:
+    GLADIATOR_FLI_7E0: 151.3008
+  response: 7E80562040F010A
+- expected_values:
+    GLADIATOR_FLI_7E0: 151.8696
+  response: 7E80562040F010B
+- expected_values:
+    GLADIATOR_FLI_7E0: 152.4384
+  response: 7E80562040F010C
+- expected_values:
+    GLADIATOR_FLI_7E0: 153.0072
+  response: 7E80562040F010D

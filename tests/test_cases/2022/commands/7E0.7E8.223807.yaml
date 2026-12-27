@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.223807
+test_cases:
+- expected_values:
+    GLADIATOR_DIST_SINCE_DPF_REGEN: 44
+  response: 7E8066238070001B8
+- expected_values:
+    GLADIATOR_DIST_SINCE_DPF_REGEN: 45
+  response: 7E8066238070001C2
+- expected_values:
+    GLADIATOR_DIST_SINCE_DPF_REGEN: 46
+  response: 7E8066238070001CC
+- expected_values:
+    GLADIATOR_DIST_SINCE_DPF_REGEN: 52
+  response: '7E806623807000208'
+- expected_values:
+    GLADIATOR_DIST_SINCE_DPF_REGEN: 53
+  response: '7E806623807000212'
+- expected_values:
+    GLADIATOR_DIST_SINCE_DPF_REGEN: 54
+  response: 7E80662380700021C

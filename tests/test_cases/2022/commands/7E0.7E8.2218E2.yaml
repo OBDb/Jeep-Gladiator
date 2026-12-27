@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2218E2
+test_cases:
+- expected_values:
+    GLADIATOR_DPF_DIFF_P: -29490.6
+  response: 7E8056218E28006
+- expected_values:
+    GLADIATOR_DPF_DIFF_P: -29483.4
+  response: 7E8056218E2804E

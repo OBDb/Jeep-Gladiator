@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2218E4
+test_cases:
+- expected_values:
+    GLADIATOR_DPF_SOOT_MASS: 59.23932
+  response: 7E8056218E40F2A
+- expected_values:
+    GLADIATOR_DPF_SOOT_MASS: 61.07052
+  response: 7E8056218E40FA2
+- expected_values:
+    GLADIATOR_DPF_SOOT_MASS: 62.62704
+  response: 7E8056218E41008

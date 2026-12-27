@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2203BC
+test_cases:
+- expected_values:
+    GLADIATOR_ODO_03BC: 86040.1
+  response: 7E8076203BC0520DE24
+- expected_values:
+    GLADIATOR_ODO_03BC: 86041.1
+  response: 7E8076203BC0520E20C
+- expected_values:
+    GLADIATOR_ODO_03BC: 86042.3
+  response: 7E8076203BC0520E6BC
+- expected_values:
+    GLADIATOR_ODO_03BC: 86048.4
+  response: 7E8076203BC0520FE90
+- expected_values:
+    GLADIATOR_ODO_03BC: 86048.9
+  response: 7E8076203BC05210084
