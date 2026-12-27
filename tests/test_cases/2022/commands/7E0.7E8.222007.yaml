@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222007
+test_cases:
+- expected_values:
+    GLADIATOR_ODO_LAST_OVERSPEED: 0
+  response: '7E80762200700000000'

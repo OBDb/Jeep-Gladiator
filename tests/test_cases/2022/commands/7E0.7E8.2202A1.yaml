@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.2202A1
+test_cases:
+- expected_values:
+    GLADIATOR_FUEL_RAIL_P: 3.77
+  response: |-
+    7E8100D6202A1080010
+    7E8211A1B0600000000
+- expected_values:
+    GLADIATOR_FUEL_RAIL_P: 8.845
+  response: |-
+    7E8100D6202A1080010
+    7E8213D3F1100000000
+- expected_values:
+    GLADIATOR_FUEL_RAIL_P: 9.28
+  response: |-
+    7E8100D6202A1080010
+    7E82140400F00000000
+- expected_values:
+    GLADIATOR_FUEL_RAIL_P: 13.775
+  response: |-
+    7E8100D6202A1080010
+    7E8215F5F2100000000
+- expected_values:
+    GLADIATOR_FUEL_RAIL_P: 16.82
+  response: |-
+    7E8100D6202A1080010
+    7E82174722B00000000
+- expected_values:
+    GLADIATOR_FUEL_RAIL_P: 7.685
+  response: |-
+    7E8100D6202A1200010
+    7E82135350A00000000

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.223805
+test_cases:
+- expected_values:
+    GLADIATOR_TOT_FUEL_CORR_CYL_6: 326.81
+  response: 7E8056238057FA9
+- expected_values:
+    GLADIATOR_TOT_FUEL_CORR_CYL_6: 327.67
+  response: 7E8056238057FFF
+- expected_values:
+    GLADIATOR_TOT_FUEL_CORR_CYL_6: -327.6
+  response: '7E8056238058008'

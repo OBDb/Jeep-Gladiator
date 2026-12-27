@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.223800
+test_cases:
+- expected_values:
+    GLADIATOR_TOT_FUEL_CORR_CYL_1: 327.38
+  response: 7E8056238007FE2
+- expected_values:
+    GLADIATOR_TOT_FUEL_CORR_CYL_1: 327.42
+  response: 7E8056238007FE6
+- expected_values:
+    GLADIATOR_TOT_FUEL_CORR_CYL_1: 327.46
+  response: 7E8056238007FEA
+- expected_values:
+    GLADIATOR_TOT_FUEL_CORR_CYL_1: 327.51
+  response: 7E8056238007FEF
+- expected_values:
+    GLADIATOR_TOT_FUEL_CORR_CYL_1: 327.61
+  response: 7E8056238007FF9
+- expected_values:
+    GLADIATOR_TOT_FUEL_CORR_CYL_1: 327.67
+  response: 7E8056238007FFF
+- expected_values:
+    GLADIATOR_TOT_FUEL_CORR_CYL_1: -327.42
+  response: 7E805623800801A
+- expected_values:
+    GLADIATOR_TOT_FUEL_CORR_CYL_1: -327.38
+  response: 7E805623800801E
+- expected_values:
+    GLADIATOR_TOT_FUEL_CORR_CYL_1: -327.31
+  response: '7E8056238008025'
+- expected_values:
+    GLADIATOR_TOT_FUEL_CORR_CYL_1: -327.09
+  response: 7E805623800803B

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2218DE
+test_cases:
+- expected_values:
+    GLADIATOR_INLET_DPF_GAS_T: 38.15749
+  response: 7E8056218DE0F92
+- expected_values:
+    GLADIATOR_INLET_DPF_GAS_T: 50.35366
+  response: 7E8056218DE1200
+- expected_values:
+    GLADIATOR_INLET_DPF_GAS_T: 190.55086
+  response: 7E8056218DE2DEE
+- expected_values:
+    GLADIATOR_INLET_DPF_GAS_T: 273.64957
+  response: 7E8056218DE3E7C
