@@ -19,6 +19,12 @@ test_cases:
     4C0100962A0F2007C31
     4C0211D0B5DF2007C31
 - expected_values:
+    GLADIATOR_TP_FR: 33
+    GLADIATOR_TT_FR: 14
+  response: |-
+    4C0100962A0F2008440
+    4C02100035DF2008440
+- expected_values:
     GLADIATOR_TP_FR: 40
     GLADIATOR_TT_FR: 2
   response: |-
@@ -36,12 +42,6 @@ test_cases:
   response: |-
     4C0100962A0F200AA3F
     4C02100035DF200AA3F
-- expected_values:
-    GLADIATOR_TP_FR: 42.5
-    GLADIATOR_TT_FR: 14
-  response: |-
-    4C0100962A0F200AA40
-    4C02100035DF200AA40
 - expected_values:
     GLADIATOR_TP_FR: 44
     GLADIATOR_TT_FR: 18
