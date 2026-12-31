@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     GLADIATOR_ODO_03BC: 86048.9
   response: 7E8076203BC05210084
+- expected_values:
+    GLADIATOR_ODO_03BC: 86324
+  response: 7E8076203BC05253320
